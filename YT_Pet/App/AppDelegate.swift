@@ -1,10 +1,3 @@
-//
-//  AppDelegate.swift
-//  YT_Pet
-//
-//  Created by Magzhan Zhumaly on 24.09.2025.
-//
-
 import UIKit
 
 @main

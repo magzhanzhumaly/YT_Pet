@@ -16,7 +16,46 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
         // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
         // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
-        guard let _ = (scene as? UIWindowScene) else { return }
+        
+//        guard let windowScene = (scene as? UIWindowScene) else { return }
+        
+        
+        
+//
+//        let window = UIWindow(windowScene: windowScene)
+//
+//        let tabItems = [ /* same TabItem array */ ]
+//        let vcs: [UIViewController] = [ /* same 5 view controllers */ ]
+//        let customTab = CustomTabBarController(tabItems: tabItems, viewControllers: vcs)
+//
+//        window.rootViewController = customTab
+//        self.window = window
+//        window.makeKeyAndVisible()
+        
+        
+        guard let windowScene = (scene as? UIWindowScene) else { return }
+//        let window = UIWindow(windowScene: windowScene)
+//
+//        let tabItems = [
+//            TabItem(title: "Home", systemImageName: "house.fill"),
+//            TabItem(title: "Shorts", systemImageName: "play.square.fill"),
+//            TabItem(title: "Create", systemImageName: "plus.app.fill"),
+//            TabItem(title: "Subscriptions", systemImageName: "rectangle.stack.person.crop"),
+//            TabItem(title: "Library", systemImageName: "folder.fill")
+//        ]
+//
+//        let vcs: [UIViewController] = [
+//            DemoViewController(text: "Home", background: .systemGray6),
+//            DemoViewController(text: "Shorts", background: .systemYellow),
+//            DemoViewController(text: "Create", background: .systemBlue),
+//            DemoViewController(text: "Subscriptions", background: .systemGreen),
+//            DemoViewController(text: "Library", background: .systemPurple)
+//        ]
+//
+//        let customTab = CustomTabBarController(tabItems: tabItems, viewControllers: vcs)
+//        window.rootViewController = customTab
+//        self.window = window
+//        window.makeKeyAndVisible()
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
